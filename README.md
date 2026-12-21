@@ -1,115 +1,50 @@
-<h1 align="center">Emanuele Licata</h1>
-<p align="center"><em>I build software. Then I try to break it. Then I understand it.</em></p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0C1116,55:12312F,100:42C9BE&height=130&text=Emanuele%20Licata&fontSize=44&fontColor=F1F5F6&fontAlignY=40&desc=I%20build%20software.%20Then%20I%20try%20to%20break%20it.&descSize=17&descAlignY=68&descColor=C9F2EE" width="100%" alt="Emanuele Licata — I build software. Then I try to break it."/>
 
 <p align="center">
-  <a href="https://www.veltryxworks.com/emanuele/">
-    <img src="https://img.shields.io/badge/website-veltryxworks.com%2Femanuele-0C1116?style=flat-square&logo=googlechrome&logoColor=white" alt="Website"/>
-  </a>
-  &nbsp;
-  <a href="https://www.linkedin.com/in/emanuele-licata-579037274">
-    <img src="https://img.shields.io/badge/LinkedIn-Emanuele%20Licata-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  &nbsp;
-  <a href="mailto:emanuelelicatamail@gmail.com">
-    <img src="https://img.shields.io/badge/email-emanuelelicatamail%40gmail.com-black?style=flat-square&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+  <a href="https://www.veltryxworks.com/emanuele/"><img src="https://img.shields.io/badge/website-veltryxworks.com%2Femanuele-42C9BE?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=0C1116" alt="Website"/></a>
+  <a href="https://www.veltryxworks.com/"><img src="https://img.shields.io/badge/freelance-Veltryxworks-42C9BE?style=for-the-badge&logo=rocket&logoColor=white&labelColor=0C1116" alt="Veltryxworks"/></a>
+  <a href="https://www.linkedin.com/in/emanuele-licata-579037274"><img src="https://img.shields.io/badge/linkedin-Emanuele%20Licata-0A66C2?style=for-the-badge&labelColor=0C1116" alt="LinkedIn"/></a>
+  <a href="mailto:emanuelelicatamail@gmail.com"><img src="https://img.shields.io/badge/email-get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0C1116" alt="Email"/></a>
 </p>
 
----
+<p align="center">
+  CS student at <a href="https://www.unimi.it/it/corsi/laurea-triennale/informatica">UniMi</a>. I work on <b>backend</b> and <b>security</b>:
+  I build the system, then I attack it to find where trust breaks down.
+</p>
 
-## 👾 whoami
+<h3 align="center">🛠️ stack</h3>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=go,py,ts,js,java,spring,nestjs,nodejs,react,flutter,php,c,cpp,sqlite,mysql,mongodb,git,linux&perline=18&theme=dark" alt="Go, Python, TypeScript, JavaScript, Java, Spring, NestJS, Node.js, React, Flutter, PHP, C, C++, SQLite, MySQL, MongoDB, Git, Linux"/>
+</p>
 
-CS student at [UniMi](https://www.unimi.it/it/corsi/laurea-triennale/informatica), working the seam between
-**backend** and **security**: building the thing, then figuring out how it comes apart.
+<h3 align="center">🗡️ offensive security</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Kali%20Linux-268BEE?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux"/>
+  <img src="https://img.shields.io/badge/Burp%20Suite-FF6633?style=for-the-badge&logo=burpsuite&logoColor=white" alt="Burp Suite"/>
+  <img src="https://img.shields.io/badge/Caido-1E1B2E?style=for-the-badge" alt="Caido"/>
+  <img src="https://img.shields.io/badge/Nmap-0E3A5B?style=for-the-badge&logo=gnubash&logoColor=white" alt="Nmap"/>
+  <img src="https://img.shields.io/badge/ffuf-2B2B2B?style=for-the-badge&logo=gnubash&logoColor=white" alt="ffuf"/>
+  <img src="https://img.shields.io/badge/nuclei-1A2B3C?style=for-the-badge&logo=gnubash&logoColor=white" alt="nuclei"/>
+  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark"/>
+  <br>
+  <img src="https://img.shields.io/badge/sqlmap-3A1F1F?style=for-the-badge&logo=gnubash&logoColor=white" alt="sqlmap"/>
+  <img src="https://img.shields.io/badge/jwt__tool-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="jwt_tool"/>
+  <img src="https://img.shields.io/badge/linPEAS-2E3440?style=for-the-badge&logo=linux&logoColor=white" alt="linPEAS"/>
+  <img src="https://img.shields.io/badge/pwntools-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="pwntools"/>
+  <img src="https://img.shields.io/badge/Ghidra-C8102E?style=for-the-badge" alt="Ghidra"/>
+  <img src="https://img.shields.io/badge/Hashcat-1F1F1F?style=for-the-badge&logo=hashcat&logoColor=white" alt="Hashcat"/>
+  <img src="https://img.shields.io/badge/OWASP-000000?style=for-the-badge&logo=owasp&logoColor=white" alt="OWASP"/>
+</p>
 
-Most of what I actually learn comes from reading other people's code and asking why it was written that way.
-I also freelance as **[Veltryxworks](https://www.veltryxworks.com/)**, building websites, apps and backends
-for small businesses and professionals.
-
-More about me and what I build: **[veltryxworks.com/emanuele](https://www.veltryxworks.com/emanuele/)**
-
----
-
-## 🛠️ projects
-
-| | |
-|---|---|
-| **[hearthmint](https://github.com/EmaLica/hearthmint)** | Money manager for the whole family, self-hosted on a small computer at home. Private and shared spaces, works offline, reminds you of bills, tracks budgets and savings goals.<br><sub>React · Hono · SQLite</sub> |
-| **[Tempus](https://github.com/EmaLica/Tempus)** | Native Pomodoro timer for GNOME. Tasks imported from Markdown, stats by subject, a focus mode that silences notifications, a GNOME Shell widget, packaged as a Flatpak.<br><sub>Python · GTK4 · libadwaita</sub> |
-| **[Vouched](https://github.com/EmaLica/Vouched)** | Verified reviews: each client gets a single-use token link, and that's the only way to leave one. React moderation panel on a mock API for now, NestJS backend next.<br><sub>React · TypeScript · NestJS</sub> |
-| **Sojourner** <sub>(in progress)</sub> | Minecraft mod with an autonomous rover that explores unknown terrain on its own: occupancy map from raycasts, A* for planning, D* Lite to replan when the terrain changes.<br><sub>Java 21 · Fabric</sub> |
-
----
-
-## 🔧 the stack, by how I use it
-
-<table>
+<table align="center">
   <tr>
-    <td valign="top"><b>backend&nbsp;&&nbsp;apis</b></td>
-    <td valign="top">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="28" title="Java"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="28" title="Spring"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="28" title="Node.js"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nestjs/nestjs-original.svg" height="28" title="NestJS"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original.svg" height="28" title="Go"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="28" title="Python"/>
-    </td>
-    <td valign="top"><b>web&nbsp;&&nbsp;mobile</b></td>
-    <td valign="top">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="28" title="TypeScript"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" height="28" title="React"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="28" title="JavaScript"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/php/php-original.svg" height="28" title="PHP"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" height="28" title="Flutter"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg" height="28" title="Dart"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="28" title="HTML5"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="28" title="CSS3"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bootstrap/bootstrap-original.svg" height="28" title="Bootstrap"/>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><b>close&nbsp;to&nbsp;the&nbsp;metal</b></td>
-    <td valign="top">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="28" title="C"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/cplusplus/cplusplus-original.svg" height="28" title="C++"/>
-    </td>
-    <td valign="top"><b>data</b></td>
-    <td valign="top">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sqlite/sqlite-original.svg" height="28" title="SQLite"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="28" title="MySQL"/>&nbsp;
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="28" title="MongoDB"/>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top"><b>always&nbsp;open</b></td>
-    <td valign="top">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="28" title="Git"/>
-    </td>
-    <td></td>
-    <td></td>
+    <td align="center" width="33%"><b>🌐 web apps</b><br><sub>OWASP Top 10: injection, XSS, SSRF, broken access control</sub></td>
+    <td align="center" width="33%"><b>🔑 auth &amp; APIs</b><br><sub>JWT and session flaws, OAuth flows, IDOR in REST APIs</sub></td>
+    <td align="center" width="33%"><b>🐧 linux</b><br><sub>enumeration, misconfigurations, privilege escalation</sub></td>
   </tr>
 </table>
 
----
-
-## 🧠 what I think about
-
-```
-🧩 backend systems      →   how things scale, fail, and recover
-🔐 software security    →   where trust breaks down
-⚙️  system internals    →   what the abstraction is hiding
-🤖 autonomous systems   →   finding a path with half a map
-```
-
----
-
-## 📡 currently
-
-- 📖 &nbsp; Reading source before I reach for the docs
-- 🌱 &nbsp; Getting fluent in **Go** and **NestJS**
-- 🌐 &nbsp; Building client sites as [Veltryxworks](https://www.veltryxworks.com/)
-- 🎓 &nbsp; Bachelor of CS @ UniMi, Milan
-
----
-
-<p align="center"><sub>🔁 &nbsp; code → break → understand → repeat</sub></p>
+<p align="center">
+  <code>recon</code> → <code>enumerate</code> → <code>exploit</code> → <code>escalate</code> → <code>report</code><br>
+  <sub>Only on labs, CTFs and systems I'm authorized to test.</sub>
+</p>
